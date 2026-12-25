@@ -1,2 +1,5 @@
-# codeaibc-rehmankhalilullah1-joie-salon-spa-karachi
-joie-salon-spa-karachi by Rehman Khalilullah
+# joie-salon-spa-karachi
+
+Built by **Rehman Khalilullah** with CodeAIBC Studio.
+
+Live website: https://codeaibc.commandercity.org/rehmankhalilullah1/joie-salon-spa-karachi/
